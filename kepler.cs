@@ -54,6 +54,6 @@ class Program
         }
 
         Console.WriteLine($"\nGame over! Your score: {score}/{rounds}");
-        Console.WriteLine("Thanks for playing!");
+        Console.WriteLine("Thanks for playig!");
     }
 }
